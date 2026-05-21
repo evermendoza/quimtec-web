@@ -1608,3 +1608,88 @@ a.nav-link.filter {
 	transform: translateY(-2px);
 	box-shadow: 0 4px 14px rgba(29,161,242,0.4);
 }
+
+/* ============ DETION SUBLINE DIVIDERS ============ */
+.detion-subline-divider {
+	display: flex;
+	align-items: center;
+	gap: 1rem;
+	margin: 1rem 0 1.5rem;
+}
+.detion-subline-divider::before,
+.detion-subline-divider::after {
+	content: '';
+	flex: 1;
+	height: 1px;
+	background: rgba(21,101,167,0.15);
+}
+.detion-subline-divider span {
+	font-family: 'Barlow Condensed', sans-serif;
+	font-size: 0.85rem;
+	font-weight: 700;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	color: var(--q-blue-mid);
+	white-space: nowrap;
+	background: var(--q-blue-light);
+	padding: 0.35rem 1rem;
+	border-radius: 20px;
+}
+.detion-subline-divider span i {
+	color: var(--q-blue-bright);
+}
+
+/* ============ RVC CONCENTRADO ============ */
+.rvc-concentrado-notice {
+	background: #fffbeb;
+	border: 1px solid #f6ad55;
+	border-radius: var(--q-radius-sm);
+	padding: 0.75rem 1.25rem;
+	font-size: 0.88rem;
+	color: #744210;
+	margin-bottom: 1.75rem;
+}
+.rvc-concentrado-notice i {
+	color: #dd6b20;
+}
+
+.product-concentrado-stamp {
+	position: absolute;
+	top: 0.75rem;
+	right: 0.75rem;
+	background: #dd6b20;
+	color: #fff;
+	font-family: 'Barlow Condensed', sans-serif;
+	font-size: 0.7rem;
+	font-weight: 800;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	padding: 0.2rem 0.6rem;
+	border-radius: 4px;
+	z-index: 2;
+	box-shadow: 0 2px 6px rgba(221,107,32,0.4);
+}
+
+.product-concentrado-note {
+	font-size: 0.78rem;
+	font-weight: 600;
+	color: #dd6b20;
+	margin-bottom: 0.4rem;
+}
+.product-concentrado-note i {
+	font-size: 0.75rem;
+}
+
+/* ============ PLACEHOLDER CARDS ============ */
+.product-card--placeholder {
+	opacity: 0.72;
+	border-style: dashed;
+}
+.product-card--placeholder:hover {
+	opacity: 1;
+}
+.placeholder-text {
+	color: var(--q-gray-mid);
+	font-style: italic;
+	font-size: 0.88rem;
+}
